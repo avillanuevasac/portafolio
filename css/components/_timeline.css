@@ -1,0 +1,111 @@
+.linea-tiempo {
+  position: relative;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem 0;
+}
+
+.linea-tiempo::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background-color: var(--azul-grisaceo);
+  border-radius: 3px;
+}
+
+.elemento-linea-tiempo {
+  position: relative;
+  width: 50%;
+  padding: 1rem 2rem;
+  margin-bottom: 2rem;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.elemento-linea-tiempo:nth-child(odd) {
+  left: 0;
+  padding-right: 3rem;
+  text-align: right;
+}
+
+.elemento-linea-tiempo:nth-child(even) {
+  left: 50%;
+  padding-left: 3rem;
+}
+
+.elemento-linea-tiempo.es-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.punto-linea-tiempo {
+  position: absolute;
+  top: 20px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 3px solid var(--azul-mas-oscuro);
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+
+.elemento-linea-tiempo:nth-child(odd) .punto-linea-tiempo {
+  right: -9px;
+  transform: translateX(50%);
+}
+
+.elemento-linea-tiempo:nth-child(even) .punto-linea-tiempo {
+  left: -9px;
+  transform: translateX(-50%);
+}
+
+.contenido-linea-tiempo {
+  background: rgba(90, 106, 130, 0.1);
+  border: 1px solid rgba(255, 200, 44, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.elemento-linea-tiempo:hover .contenido-linea-tiempo {
+  transform: translateY(-5px);
+  border-color: var(--acento-dorado);
+  box-shadow: 0 10px 30px rgba(255, 200, 44, 0.1);
+}
+
+.elemento-linea-tiempo:hover .punto-linea-tiempo {
+  transform: translateX(var(--translateX, -50%)) scale(1.2);
+}
+.elemento-linea-tiempo:nth-child(odd):hover .punto-linea-tiempo { --translateX: 50%; }
+.elemento-linea-tiempo:nth-child(even):hover .punto-linea-tiempo { --translateX: -50%; }
+
+.fecha-linea-tiempo {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--acento-dorado);
+  margin-bottom: 0.5rem;
+}
+
+.titulo-linea-tiempo {
+  font-size: 1.4rem;
+  color: var(--blanco);
+  margin-bottom: 0.5rem;
+}
+
+.empresa-linea-tiempo {
+  font-size: 1rem;
+  color: var(--gris-claro);
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.descripcion-linea-tiempo {
+  font-size: 0.95rem;
+  color: var(--azul-grisaceo);
+  line-height: 1.7;
+}

@@ -1,0 +1,62 @@
+{
+  "formacionPrincipal": [
+    {
+      "icono": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' aria-labelledby='titulo-birrete'><title id='titulo-birrete'>Birrete de graduación</title><ellipse cx='100' cy='106' rx='50' ry='6' opacity='0.12'/><g transform='translate(0,6)'><polygon points='100,6 12,36 100,66 188,36' fill='#111' stroke='#000' stroke-width='1'/></g><path d='M60 70 q40 30 80 0 v10 q0 6 -20 10 h-40 q-20 -4 -20 -10 z' fill='#0b0b0b' stroke='#000' stroke-width='1'/><g transform='translate(100,36)'><path d='M0 0 q8 14 2 24' stroke='#b8860b' stroke-width='3' fill='none' stroke-linecap='round'/><g transform='translate(2,24)'><circle cx='0' cy='0' r='6' fill='#b8860b'/><path d='M-3 2 q3 5 6 0' fill='#b8860b'/></g><path d='M-42 -6 q42 8 84 0' stroke='#b8860b' stroke-width='2' fill='none' stroke-linecap='round'/></g></svg>",
+      "titulo": "Ingeniería de Software con Inteligencia Artificial",
+      "institucion": "SENATI Campus Virtual | 2025 - Actualidad",
+      "descripcion": "Cursando estudios superiores enfocados en el desarrollo de software moderno, con una especialización en algoritmos de inteligencia artificial, aprendizaje automático y ciencia de datos."
+    }
+  ],
+  "certificaciones": [
+    {
+      "titulo": "Conceptos Básicos de Hardware de Computadora",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/conceptos-hardware-computadoras.jpg"
+    },
+    {
+      "titulo": "Conciencia digital",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/conciencia-digital.jpg"
+    },
+    {
+      "titulo": "Create Digital Content, Comunicate and Collaborate Online",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/creacion-contenido.jpg"
+    },
+    {
+      "titulo": "Introducción a la Ciencia de Datos",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/data-science-fundamentals.jpg"
+    },
+    {
+      "titulo": "Introducción al Internet de las Cosas y Transformación Digital",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/internet_of_things.jpg"
+    },
+    {
+      "titulo": "JavaScript Essentials 1",
+      "institucion": "Networking Academy - Cisco Networking Academy",
+      "url": "./img/certificados/js1-fundamentals.jpg"
+    },
+    {
+      "titulo": "Fundamentos de Python 1",
+      "institucion": "MTPE Perú - Cisco Networking Academy",
+      "url": "./img/certificados/python1-fundamentals.jpg"
+    },
+    {
+      "titulo": "Fundamentos de Python 2",
+      "institucion": "Networking Academy - Cisco Networking Academy",
+      "url": "./img/certificados/python2-fundamentals.jpg"
+    },
+    {
+      "titulo": "Conceptos básicos de redes",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/redes_fundamentals.jpg"
+    },
+    {
+      "titulo": "Uso de Computadoras y Dispositivos Móviles",
+      "institucion": "SENATI Campus Virtual - Cisco Networking Academy",
+      "url": "./img/certificados/uso-computadoras-moviles.jpg"
+    }
+  ]
+}

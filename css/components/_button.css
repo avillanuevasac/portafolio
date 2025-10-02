@@ -1,0 +1,107 @@
+.boton {
+  padding: 12px 24px;
+  border: 2px solid var(--acento-dorado);
+  background: transparent;
+  color: var(--acento-dorado);
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.boton:hover {
+  background: var(--acento-dorado);
+  color: var(--azul-mas-oscuro);
+}
+
+.btn-certificado {
+  margin-top: 1rem;
+  padding: 8px 16px;
+  background: transparent;
+  color: var(--acento-dorado);
+  border: 1px solid var(--acento-dorado);
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-certificado:hover {
+  background: var(--acento-dorado);
+  color: var(--azul-mas-oscuro);
+}
+
+.boton-proyecto {
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  flex-grow: 1;
+  transition: all 0.3s ease;
+}
+
+.boton-proyecto.primario {
+  background: var(--acento-dorado);
+  color: var(--azul-mas-oscuro);
+  border: 2px solid var(--acento-dorado);
+}
+
+.boton-proyecto.primario:hover {
+  background: transparent;
+  color: var(--acento-dorado);
+}
+
+.boton-proyecto.secundario {
+  background: transparent;
+  color: var(--gris-claro);
+  border: 2px solid var(--azul-grisaceo);
+}
+
+.boton-proyecto.secundario:hover {
+  background: var(--azul-grisaceo);
+  color: var(--blanco);
+  border-color: var(--azul-grisaceo);
+}
+
+.boton-proyecto.deshabilitado {
+  background: transparent;
+  border-color: var(--azul-grisaceo);
+  color: var(--azul-grisaceo);
+  cursor: not-allowed;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.boton-proyecto.deshabilitado:hover {
+  background: transparent;
+  color: var(--azul-grisaceo);
+}
+
+.boton-enviar {
+  padding: 12px 24px;
+  border: 2px solid var(--acento-dorado);
+  background: var(--acento-dorado);
+  color: var(--azul-mas-oscuro);
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.boton-enviar:hover {
+  background: transparent;
+  color: var(--acento-dorado);
+}
+
+.boton-enviar:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}

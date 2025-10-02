@@ -1,0 +1,27 @@
+/* 1. Base y Fundamentos */
+@import url('./base/_variables.css');
+@import url('./base/_base.css');
+@import url('./base/_typography.css');
+
+/* 2. Estructura Principal (Layout) */
+@import url('./layout/_header.css');
+@import url('./layout/_main.css');
+@import url('./layout/_footer.css');
+
+/* 3. Componentes Reutilizables */
+@import url('./components/_button.css');
+@import url('./components/_badge.css');
+@import url('./components/_card.css');
+@import url('./components/_timeline.css');
+@import url('./components/_modal.css');
+@import url('./components/_form.css');
+
+/* 4. Estilos Específicos de Páginas */
+@import url('./pages/_inicio.css');
+@import url('./pages/_acerca-de.css');
+@import url('./pages/_educacion.css');
+@import url('./pages/_proyectos.css');
+@import url('./pages/_contacto.css');
+
+/* 5. Estilos Responsivos (se importan al final para que sobrescriban) */
+@import url('./_responsive.css');

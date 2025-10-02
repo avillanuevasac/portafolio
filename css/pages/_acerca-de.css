@@ -1,0 +1,44 @@
+.texto-acerca-de {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--azul-grisaceo);
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 3rem;
+}
+
+.seccion-habilidades-badges {
+  max-width: 900px;
+  margin: 4rem auto 0;
+}
+
+.seccion-habilidades-badges .titulo-seccion {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.categoria-badges {
+  margin-bottom: 3rem;
+}
+
+.titulo-categoria-badge {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--gris-claro);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.titulo-categoria-badge::before {
+  content: '◆';
+  color: var(--acento-dorado);
+  margin-right: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.contenedor-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1rem;
+}

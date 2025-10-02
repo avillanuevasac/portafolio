@@ -1,0 +1,12 @@
+[
+  {
+    "imagen": "../img/proyectos/encriptador_texto.png",
+    "alt": "Vista previa del Encriptador de Texto",
+    "categoriaIcono": "🌐",
+    "titulo": "Plataforma Encriptador de Texto",
+    "descripcion": "Aplicación web sencilla y práctica que permite a los usuarios encriptar y desencriptar texto utilizando un algoritmo simple. Ideal para enviar mensajes discretos y aprender sobre fundamentos de codificación.",
+    "stack": ["Javascript", "CSS", "HTML"],
+    "demoUrl": "https://encriptador-texto-two.vercel.app/",
+    "codigoUrl": ""
+  }
+]

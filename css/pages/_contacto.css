@@ -1,0 +1,53 @@
+.pagina-contacto .titulo-pagina {
+  margin-bottom: 0.5rem;
+}
+.contenedor-contacto {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 3rem;
+  background: rgba(4, 20, 41, 0.7);
+  border: 1px solid var(--azul-grisaceo);
+  padding: 3rem;
+  border-radius: 20px;
+  margin-top: 3rem;
+}
+.titulo-info-contacto {
+  font-size: 1.8rem;
+  color: var(--blanco);
+  margin-bottom: 1rem;
+}
+.descripcion-info-contacto {
+  color: var(--azul-grisaceo);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+.lista-contacto {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.lista-contacto li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--gris-claro);
+}
+.lista-contacto a {
+  color: var(--gris-claro);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.lista-contacto a:hover {
+  color: var(--acento-dorado);
+}
+.icono-contacto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 200, 44, 0.1);
+  border-radius: 50%;
+  color: var(--acento-dorado);
+}

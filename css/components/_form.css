@@ -1,0 +1,100 @@
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.grupo-formulario {
+  position: relative;
+}
+
+.grupo-formulario.con-icono .icono-input {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--azul-grisaceo);
+  pointer-events: none;
+  transition: color 0.3s ease;
+}
+
+.grupo-formulario.con-icono input {
+  padding-left: 45px;
+}
+
+.grupo-formulario input:focus + .icono-input {
+  color: var(--acento-dorado);
+}
+
+.grupo-formulario input,
+.grupo-formulario textarea {
+  width: 100%;
+  background: var(--azul-oscuro);
+  border: 1px solid var(--azul-grisaceo);
+  border-radius: 8px;
+  padding: 14px;
+  color: var(--blanco);
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario textarea:focus {
+  outline: none;
+  border-color: var(--acento-dorado);
+  box-shadow: 0 0 10px rgba(255, 200, 44, 0.2);
+}
+
+.grupo-formulario textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.mensaje-estado-formulario {
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+  display: none;
+  animation: aparecerSuave 0.4s ease;
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mensaje-estado-formulario.exito {
+  display: block;
+  background-color: rgba(40, 167, 69, 0.15);
+  border: 1px solid rgba(40, 167, 69, 0.6);
+  color: #28a745;
+}
+
+.mensaje-estado-formulario.error {
+  display: block;
+  background-color: rgba(220, 53, 69, 0.15);
+  border: 1px solid rgba(220, 53, 69, 0.6);
+  color: #dc3545;
+}
+
+.mensaje-estado-formulario.desvaneciendo {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.spinner-boton {
+  display: none;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(4, 20, 41, 0.3);
+  border-top-color: var(--azul-mas-oscuro);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.boton-enviar.enviando .texto-boton {
+  display: none;
+}
+.boton-enviar.enviando .spinner-boton {
+  display: block;
+}

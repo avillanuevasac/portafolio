@@ -1,0 +1,21 @@
+.contenido-principal {
+  margin-top: 70px;
+  min-height: calc(100vh - 70px);
+  padding: 2rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pagina {
+  display: none;
+  animation: aparecerSuave 0.5s ease-in;
+}
+
+.pagina.activa {
+  display: block;
+}
+
+.seccion {
+  margin-bottom: 3rem;
+}

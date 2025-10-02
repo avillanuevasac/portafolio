@@ -1,0 +1,16 @@
+[
+  {
+    "fecha": "2024 - 2025",
+    "titulo": "Ingeniero de Software (Full Stack)",
+    "empresa": "Google",
+    "descripcion": "Formé parte del equipo de Google Cloud, donde contribuí al desarrollo de paneles de control para clientes. Utilicé Angular y TypeScript para el frontend y Go para microservicios del backend, enfocándome en la escalabilidad y la baja latencia.",
+    "color": "linear-gradient(135deg, #34a853, #4285f4)"
+  },
+  {
+    "fecha": "2023 - 2024",
+    "titulo": "Científico de Datos",
+    "empresa": "Meta (anteriormente Facebook)",
+    "descripcion": "Analicé grandes volúmenes de datos de interacción de usuarios para mejorar los algoritmos de recomendación del feed. Desarrollé y desplegué modelos de machine learning usando Python (Scikit-learn, PyTorch) y SQL en entornos de big data.",
+    "color": "linear-gradient(135deg, #833ab4, #1877f2)"
+  }
+]

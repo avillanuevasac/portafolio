@@ -1,0 +1,68 @@
+.pagina-inicio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 140px);
+  text-align: center;
+}
+
+.contenido-dev {
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-dev {
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.img-dev {
+  border-radius: 50%;
+  width: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.saludo-dev {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--azul-grisaceo);
+}
+
+.nombre-dev {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--acento-dorado), #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nombre-dev::after {
+  content: "|";
+  font-weight: normal;
+  animation: parpadeoCursor 0.7s infinite;
+}
+
+.nombre-dev.tipeo-completo::after {
+  content: "";
+}
+
+.titulo-dev {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: var(--azul-grisaceo);
+}
+
+.botones-dev {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
